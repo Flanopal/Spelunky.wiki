@@ -8,3 +8,5 @@ Většina skriptů, které jsou práci s botem důležité, se nachází v levé
 Zbylé dva řádky necháme zakomentované, jejich okomentováním bychom přepsali seed programu, podle kterého načítá jednotlivé úrovně a program by vyhazoval při načítání jednotlivých levelů další chybovou hlášku.
 
 //image
+
+// link Spuštění bota
