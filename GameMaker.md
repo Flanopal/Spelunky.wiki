@@ -18,3 +18,4 @@ Inicializační soubor nahrajeme pomocí rozbalovacího menu File v levém horn�
 spelunkbots.gmk – tento soubor nahraje rozhraní pro spouštění botů ve hře
 Spelunky.gmk – tento soubor nahraje do Game makeru samotnou hru Spelunky, část jejího obsahu, který Game maker zobrazí je až na pár výjimek shodný s obsahem spelunkbots.gmk
 
+//link Spuštění
