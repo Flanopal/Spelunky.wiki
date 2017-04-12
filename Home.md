@@ -3,7 +3,7 @@ V tomto projektu je zpracováno zprovoznění bota pro hru Spelunky, mimo to tak
 
 Pro zprovoznění od začátku:
 
-// link
+// GameMaker link
 
 Dále obsahuje:
 
