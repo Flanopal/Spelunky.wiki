@@ -1,6 +1,5 @@
 Základem fungování bota je pomocný program GameMaker.
 Ten a další pomocné soubory a knihovny jsou zde:
-
 [GameMaker](https://github.com/GET-TUDA-CHOPPA/SpelunkBots)
 
 Po stažení souboru SpelunkBots-master rozbalte cílový archiv, obsahující složky:
