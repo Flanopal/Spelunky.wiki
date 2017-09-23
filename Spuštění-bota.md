@@ -4,4 +4,4 @@ V tomto skriptu je definována proměnná bot, která se používá pro rozhodov
 Pro vytvoření bota lze pak aplikovat 2 způsoby, prvním lze vytvořit bota přímo jako nový skript v Game makeru, obdobně jako jsou vytvořeny ty příkladové. Tento způsob je spíše vhodnější pro jednodušší verze využívající jen základní prvky a rozhraní, které program pro Boty nabízí. Obdobně ho lze pak vybrat dopsáním jeho varianty do tohoto switche.
 Druhý způsob, vhodnější pro komplexnější návrhy je pak ten, že inteligenci implementujeme v C++ kódu v přiloženém projektu a do bot selektoru nahrajeme pomocí dynamicky linkované knihovny. V tomto případě v předchozím výběru dosadíme do proměnné bot hodnotu 1 a zavoláme tak BotDLLSelector, který podle celočíselného parametru zavolá příslušného bota implementovaného v dll souboru.
 
-https://github.com/Flanopal/Spelunky/wiki/Implementace-vlastn%C3%ADho-bota
+[Implementace bota](https://github.com/Flanopal/Spelunky/wiki/Implementace-vlastn%C3%ADho-bota)
