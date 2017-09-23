@@ -3,7 +3,7 @@ V tomto projektu je zpracováno zprovoznění bota pro hru Spelunky, mimo to tak
 
 Pro zprovoznění od začátku:
 
-https://github.com/Flanopal/Spelunky/wiki/GameMaker
+[Game Maker](https://github.com/Flanopal/Spelunky/wiki/GameMaker)
 
 Dále obsahuje:
 
